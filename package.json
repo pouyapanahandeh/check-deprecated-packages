@@ -17,7 +17,7 @@
   "license": "ISC",
   "devDependencies": {
     "depcheck": "^1.4.3",
-    "npm-check-updates": "^16.7.5",
+    "npm-check-updates": "^23.1.1",
     "snyk": "^1.1105.0"
   },
   "dependencies": {
